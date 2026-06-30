@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Worawee | University Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f7f7fc;
+    color:#333;
+}
+
+header{
+    background:#4f46e5;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+section{
+    max-width:950px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+h2{
+    color:#4f46e5;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #eee;
+}
+
+ul{
+    line-height:1.8;
+}
+
+footer{
+    background:#4f46e5;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Worawee</h1>
+    <p>University Admission Portfolio</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>Profile</h2>
+
+<table>
+<tr>
+<td><strong>Name</strong></td>
+<td>Worawee</td>
+</tr>
+
+<tr>
+<td><strong>Nickname</strong></td>
+<td>...</td>
+</tr>
+
+<tr>
+<td><strong>Date of Birth</strong></td>
+<td>...</td>
+</tr>
+
+<tr>
+<td><strong>School</strong></td>
+<td>...</td>
+</tr>
+
+<tr>
+<td><strong>Program</strong></td>
+<td>Science-Mathematics</td>
+</tr>
+
+<tr>
+<td><strong>Dream Faculty</strong></td>
+<td>Faculty of Engineering / Computer Science</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Education</h2>
+
+<ul>
+<li>Primary School</li>
+<li>Secondary School</li>
+<li>Current High School</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Activities</h2>
+
+<ul>
+<li>Student Council</li>
+<li>Volunteer Activities</li>
+<li>Academic Camp</li>
+<li>Science Fair</li>
+<li>Coding Competition</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Certificates</h2>
+
+<ul>
+<li>Python Programming Certificate</li>
+<li>English Competition</li>
+<li>Mathematics Competition</li>
+<li>Volunteer Certificate</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Achievements</h2>
+
+<ul>
+<li>Academic Awards</li>
+<li>Competition Awards</li>
+<li>School Recognition</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Statement of Purpose (SOP)</h2>
+
+<p>
+My name is Worawee. I aspire to study in the Faculty of Computer Science because I enjoy solving problems, learning technology, and creating software that can improve people's lives.
+</p>
+
+<p>
+Throughout high school, I actively participated in academic activities, competitions, and self-learning opportunities that strengthened my analytical thinking, teamwork, and responsibility.
+</p>
+
+<p>
+I believe that studying at your university will allow me to develop my knowledge, skills, and character. My goal is to become a software engineer who creates technology that benefits society and continues learning throughout my life.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Contact</h2>
+
+<p>Email : your@email.com</p>
+<p>Phone : 08X-XXX-XXXX</p>
+<p>Facebook : ...</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Worawee | University Portfolio
+</footer>
+
+</body>
+</html>
